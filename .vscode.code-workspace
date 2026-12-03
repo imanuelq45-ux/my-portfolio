@@ -1,0 +1,22 @@
+{
+  "folders": [
+	{
+		"path": "../.vscode"
+	},
+	{
+		"path": "../AMIGOS SCH"
+	},
+	{
+		"path": "../day 5"
+	},
+	{
+		"path": "../SELF PRACTICE"
+	},
+	{
+		"path": "../Telegram day 3"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "day 5"
+  }
+}
